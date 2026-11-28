@@ -13,6 +13,7 @@ Discover amazing AI-powered websites that can help you save time, boost producti
 - "Claude" (https://claude.ai/) – Writing and problem-solving.
 - "Microsoft Copilot" (https://copilot.microsoft.com/) – Everyday AI assistance.
 - "Poe" (https://poe.com/) – Explore different AI bots.
+- "Orkas" (https://github.com/Orkas-AI/Orkas) – Local-first desktop AI assistant that coordinates specialist agents for research and document work.
 
 🎨 AI Image & Design Tools
 
